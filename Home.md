@@ -2,7 +2,7 @@
 
 **1. Instalación del sistema operativo**
 
-[Descargar Ubuntu Server 14.04 64 bits](http://releases.ubuntu.com/14.04/ubuntu-14.04.3-server-amd64.iso)
+[Descargar Ubuntu Server 14.04 64 bits](http://releases.ubuntu.com/14.04)
 
 Durante la instalacion, cuando nos da a elegir, seleccionamos **OpenSSH** y **LAMP** para instalar.
 
